@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Local config (copy from config.example.yaml)
+config.yaml
+
+# Runtime data
+.hopper/
+*.log
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+*.iml
+
+# Temp / build artifacts
+/tmp/
+dist/
+*.map
